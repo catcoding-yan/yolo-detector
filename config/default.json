@@ -1,0 +1,17 @@
+{
+  "model": {
+    "name": "yolov8n.pt",
+    "conf_threshold": 0.5
+  },
+  "target_classes": ["person", "chair"],
+  "input": {
+    "type": "webcam",
+    "source": "0"
+},
+  "output": {
+    "show": true,
+    "save_json": true,
+    "save_image": true,
+    "output_dir": "output"
+  }
+}
